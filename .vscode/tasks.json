@@ -1,0 +1,18 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "CMake: build SENG550_TollSystem",
+            "type": "cmake",
+            "command": "build",
+            "targets": [
+                "SENG550_TollSystem"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
