@@ -6,7 +6,7 @@
 class ISensor
 {
 private:
-    int current_sensor_id{};
+    static int current_sensor_id;
 
 protected:
     const int m_sensor_id{};

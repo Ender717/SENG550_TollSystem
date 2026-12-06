@@ -13,6 +13,7 @@ set(SOURCE_FILES
     src/DeviceData.cpp
     src/EdgeDevice.cpp
     src/FileSensor.cpp
+    src/ISensor.cpp
     src/main.cpp
     src/SensorData.cpp
 )
