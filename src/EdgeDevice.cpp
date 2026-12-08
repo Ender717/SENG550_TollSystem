@@ -13,8 +13,11 @@ std::vector<DeviceData> EdgeDevice::getDataPackages() const
     for (const auto& sensor : m_sensors)
     {
         SensorData sensor_data = sensor->captureData();
-        DeviceData device_data{m_location_id, timestamp, sensor_data};
-        data_packages.push_back(device_data);
+        if (sensor_data != EMPTY_SENSOR_DATA)
+        {
+            DeviceData device_data{m_location_id, timestamp, sensor_data};
+            data_packages.push_back(device_data);
+        }
     }
 
     return data_packages;

@@ -5,18 +5,11 @@
 
 #include "SensorData.h"
 
-class DeviceData
+struct DeviceData
 {
-private:
-    const int m_location_id{};
-    const std::chrono::system_clock::time_point m_timestamp{};
-    const SensorData m_sensor_data{};
-
-public:
-    DeviceData(int location_id, std::chrono::system_clock::time_point timestamp, SensorData sensor_data);
-    int getLocationId() const;
-    std::chrono::system_clock::time_point getTimestamp() const;
-    SensorData getSensorData() const;
+    const int location_id{};
+    const std::chrono::system_clock::time_point timestamp{};
+    const SensorData sensor_data{};
 };
 
 #endif

@@ -1,0 +1,5 @@
+license_plate=ABC123,rfid_tag_id=RFID001
+license_plate=XYZ789
+rfid_tag_id=RFID003
+
+license_plate=AAAAAAA
